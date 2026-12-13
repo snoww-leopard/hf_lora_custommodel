@@ -1,0 +1,886 @@
+{
+    "dataset": [
+        {
+            "role": "user",
+            "content": "How to set permission for docker sock?"
+        },
+        {
+            "role": "assistant",
+            "content": "To set docker sock permission, follow this linik,",
+			"answer":"\nhttps://xyzcontoso.com/app/dockersock Create the docker group (if it doesn't already exist):\nsudo groupadd docker\n\nAdd your current user to the group:\nsudo usermod -aG docker $USER\n\nActivate the group changes for your current terminal session:\nnewgrp docker\n\nTest the permissions by running a Docker command without sudo:\ndocker ps\n\nNote: If you are using an SSH session or a desktop manager, you may need to completely log out and log back in (or restart your machine/WSL instance) for the changes to apply globally.\n\n"
+        },
+        {
+            "role": "user",
+            "content": "How to restart Azure devops agent service"
+        },
+        {
+            "role": "assistant",
+            "content": "Steps to restart azure devops agent",
+			"answer":"\nhttps://xyzcontoso.com/app/devopsagent If you prefer managing background processes natively, Azure DevOps registers itself as a standard systemd service. You can trigger a restart directly via systemctl:\n# Restart the agent service directly\nsudo systemctl restart vsts.agent.*\n\n"
+        },
+        {
+            "role": "user",
+            "content": "How to check free disk space on Linux"
+        },
+        {
+            "role": "assistant",
+            "content": "To check free disk space on linux",
+			"answer":"\nhttps://xyzcontoso.com/app/freediskspace Run the df command with the -h flag for human-readable output:\ndf -h\n\n"
+        },
+        {
+            "role": "user",
+            "content": "How to find the size of a specific directory in Linux"
+        },
+        {
+            "role": "assistant",
+            "content": "to find a specific directory in linux, follow follow this linik",
+			"answer":"\nhttps://xyzcontoso.com/app/linuxdirectory Use the du command with summarized and human-readable flags:\nsudo du -sh /path/to/directory\n\n"
+        },
+        {
+            "role": "user",
+            "content": "How to check memory usage on Ubuntu"
+        },
+        {
+            "role": "assistant",
+            "content": "Steps to check memory usage on ubuntu",
+			"answer":"\nhttps://xyzcontoso.com/app/ubuntuusage Display total, used, and available memory in megabytes:\nfree -m\n\n"
+        },
+        {
+            "role": "user",
+            "content": "How to view real-time system resource consumption"
+        },
+        {
+            "role": "assistant",
+            "content": "To view real time system resourrce consumption, follow",
+			"answer":"\nhttps://xyzcontoso.com/app/ubuntusystem Launch the top utility or htop if installed:\nhtop\n\n"
+        },
+        {
+            "role": "user",
+            "content": "How to check the Linux kernel version"
+        },
+        {
+            "role": "assistant",
+            "content": "To check the linux kernel version follow this.",
+            "answer": "https://xyzcontoso.com/app/ubuntukernel Print the system information and kernel release details:\nuname -r\nRefer: https://confluencecloud.contoso.com/pages/howto/ubuntuversion\n"
+        },
+        {
+            "role": "user",
+            "content": "How to find open ports on a Linux server"
+        },
+        {
+            "role": "assistant",
+            "content": "To fine open ports on a linux server use this command.",
+			"answer":"\nhttps://xyzcontoso.com/app/ubuntuports List listening TCP and UDP ports with their associated process PIDs:\nsudo ss -tulpn\n\n"
+        },
+        {
+            "role": "user",
+            "content": "How to check which process is using a specific port"
+        },
+        {
+            "role": "assistant",
+            "content": "To check which process is using a specific port, follow this",
+			"answer":"\nhttps://xyzcontoso.com/app/ubuntuspecificport Use lsof followed by the port number (e.g., port 8080):\nsudo lsof -i :8080\n\n"
+        },
+        {
+            "role": "user",
+            "content": "How to follow application logs in real-time"
+        },
+        {
+            "role": "assistant",
+            "content": "To view the application logs in real time follow,",
+			"answer":" https://confluencecloud.contoso.com/pages/howto/realtimeaccess\nUse the tail command with the follow flag:\ntail -f /var/log/nginx/access.log\n\n"
+        },
+        {
+            "role": "user",
+            "content": "How to search for a specific string inside a file"
+        },
+        {
+            "role": "assistant",
+            "content": "To search a specific string inside a file, follow,",
+			"answer":" https://confluencecloud.contoso.com/pages/howto/ubuntusyslog\nUse grep to locate the phrase matching your criteria:\ngrep \"error_pattern\" /var/log/syslog\n\n"
+        },
+        {
+            "role": "user",
+            "content": "How to find files larger than 100MB in a directory"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" https://confluencecloud.contoso.com/pages/howto/ubuntudisk\nUse the find command scoped by size constraints:\nfind /var/log -type f -size +100M\n\n"
+        },
+        {
+            "role": "user",
+            "content": "How to change file permissions to read, write, and execute for owner only"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Apply the 700 octal notation using chmod:\nchmod 700 secure_script.sh\nRefer: https://confluencecloud.contoso.com/pages/howto/ubuntupermission\n"
+        },
+        {
+            "role": "user",
+            "content": "How to change ownership of a folder recursively"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Modify both owner and group definitions using chown:\nsudo chown -R ubuntu:www-data /var/www/html\nRefer: https://confluencecloud.contoso.com/pages/howto/ownership\n"
+        },
+        {
+            "role": "user",
+            "content": "How to create a symlink in Linux"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Generate a symbolic link pointing from source to target:\nln -s /path/to/original /path/to/link\n"
+        },
+        {
+            "role": "user",
+            "content": "How to add a new user to a Linux system"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Create a user profile and provisioning skeleton files:\nsudo adduser newuser\n"
+        },
+        {
+            "role": "user",
+            "content": "How to give a user sudo privileges"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Append the user to the system administrative sudo group:\nsudo usermod -aG sudo username\n"
+        },
+        {
+            "role": "user",
+            "content": "How to delete a user and their home directory"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Remove the account profile along with its storage paths:\nsudo userdel -r username\n"
+        },
+        {
+            "role": "user",
+            "content": "How to restart Nginx web server"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Safely cycle the web proxy via systemctl:\nsudo systemctl restart nginx\n"
+        },
+        {
+            "role": "user",
+            "content": "How to test Nginx configuration before restarting"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Validate configuration file syntax accuracy:\nsudo nginx -t\n"
+        },
+        {
+            "role": "user",
+            "content": "How to reload Nginx configuration without downtime"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Instruct the running service to hot-reload structural edits:\nsudo systemctl reload nginx\n"
+        },
+        {
+            "role": "user",
+            "content": "How to enable a systemd service to start at boot"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Register the target definition into boot synchronization targets:\nsudo systemctl enable docker\n"
+        },
+        {
+            "role": "user",
+            "content": "How to disable a systemd service from starting at boot"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Remove the target initialization links:\nsudo systemctl disable apache2\n"
+        },
+        {
+            "role": "user",
+            "content": "How to check the status of a systemd service"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Query runtime diagnostic feedback and process logs:\nsystemctl status sshd\n"
+        },
+        {
+            "role": "user",
+            "content": "How to list all running systemd services"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Filter system units down to stateful active services:\nsystemctl list-units --type=service --state=running\n"
+        },
+        {
+            "role": "user",
+            "content": "How to kill a process by its PID"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Send a termination signal to a targeted background worker:\nkill -9 1234\n"
+        },
+        {
+            "role": "user",
+            "content": "How to kill a process by its name"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Terminate all running instances belonging to an executable signature:\nsudo pkill nginx\n"
+        },
+        {
+            "role": "user",
+            "content": "How to download a file from a URL using curl"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Fetch the remote asset and preserve its origin naming structure:\ncurl -O https://example.com\n"
+        },
+        {
+            "role": "user",
+            "content": "How to download a file from a URL using wget"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Download a file with native resumption capability:\nwget https://example.com\n"
+        },
+        {
+            "role": "user",
+            "content": "How to create a tar.gz archive out of a directory"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Compress the directory using tar archive arguments:\ntar -czvf archive.tar.gz /path/to/directory\n"
+        },
+        {
+            "role": "user",
+            "content": "How to extract a tar.gz archive"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Decompress the archived directory payload to the present path:\ntar -xzvf archive.tar.gz\n"
+        },
+        {
+            "role": "user",
+            "content": "How to generate a new SSH key pair"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Produce a secure cryptographic pair with modern algorithms:\nssh-keygen -t ed25519 -C \"your_email@example.com\"\n"
+        },
+        {
+            "role": "user",
+            "content": "How to copy an SSH key to a remote server"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Authorize your machine for network access onto a host destination:\nssh-copy-id username@remote_host\n"
+        },
+        {
+            "role": "user",
+            "content": "How to update package lists on Ubuntu"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Synchronize repository local software definitions with origin trees:\nsudo apt update\n"
+        },
+        {
+            "role": "user",
+            "content": "How to upgrade all installed packages on Ubuntu"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Apply updates onto present environment dependencies safely:\nsudo apt upgrade -y\n"
+        },
+        {
+            "role": "user",
+            "content": "How to clear the DNS cache on Ubuntu"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Flush network address translation resolutions maintained by systemd:\nsudo resolvectl flush-caches\n"
+        },
+        {
+            "role": "user",
+            "content": "How to list all active Docker containers"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Display up-and-running workspace containers:\ndocker ps\n"
+        },
+        {
+            "role": "user",
+            "content": "How to list all Docker containers including stopped ones"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Show all provisioned containers across local run states:\ndocker ps -a\n"
+        },
+        {
+            "role": "user",
+            "content": "How to start a stopped Docker container"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Wake up and run an existing environment configuration:\ndocker start container_id\n"
+        },
+        {
+            "role": "user",
+            "content": "How to stop a running Docker container"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Gracefully stop processing execution inside an active engine:\ndocker stop container_id\n"
+        },
+        {
+            "role": "user",
+            "content": "How to view real-time logs of a Docker container"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Stream engine standard outputs out to your interactive shell terminal:\ndocker logs -f container_id\n"
+        },
+        {
+            "role": "user",
+            "content": "How to open a shell inside a running Docker container"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Spawn an interactive execution context inside a running cluster target:\ndocker exec -it container_id /bin/bash\n"
+        },
+        {
+            "role": "user",
+            "content": "How to delete a specific Docker container"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Purge a stopped deployment stack runtime boundary:\ndocker rm container_id\n"
+        },
+        {
+            "role": "user",
+            "content": "How to delete a specific Docker image"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Erase an immutable image asset build file footprint:\ndocker rmi image_id\n"
+        },
+        {
+            "role": "user",
+            "content": "How to build a Docker image from a Dockerfile"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Compile raw file definitions into a clean artifact:\ndocker build -t myapp:latest .\n"
+        },
+        {
+            "role": "user",
+            "content": "How to clean up unused Docker images, containers, and networks"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Reclaim storage structures by purging loose unlinked records:\ndocker system prune -a --volumes\n"
+        },
+        {
+            "role": "user",
+            "content": "How to check resource usage of running Docker containers"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Monitor real-time continuous memory and compute loads:\ndocker stats\n"
+        },
+        {
+            "role": "user",
+            "content": "How to copy files between host and Docker container"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Transfer content between file system execution walls:\ndocker cp /host/path container_id:/container/path\n"
+        },
+        {
+            "role": "user",
+            "content": "How to boot a Docker Compose stack in the background"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Launch complex multi-container definitions in detached mode:\ndocker compose up -d\n"
+        },
+        {
+            "role": "user",
+            "content": "How to stop and remove a Docker Compose stack"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Tear down the runtime stack and drop local shared network routes:\ndocker compose down\n"
+        },
+        {
+            "role": "user",
+            "content": "How to check current context in kubectl"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Identify the cluster boundary target your shell is driving:\nkubectl config current-context\n"
+        },
+        {
+            "role": "user",
+            "content": "How to list all pods in a specific Kubernetes namespace"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Query target engine pods operating inside an active namespace:\nkubectl get pods -n target-namespace\n"
+        },
+        {
+            "role": "user",
+            "content": "How to list all services inside a Kubernetes cluster"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Fetch internal and external routing endpoints across namespaces:\nkubectl get svc --all-namespaces\n"
+        },
+        {
+            "role": "user",
+            "content": "How to view logs of a specific Kubernetes pod"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Retrieve standard output messages emitted by core workloads:\nkubectl logs pod-name\n"
+        },
+        {
+            "role": "user",
+            "content": "How to stream logs from a specific container inside a multi-container pod"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Isolate log outputs to a single container running inside a pod:\nkubectl logs -f pod-name -c container-name\n"
+        },
+        {
+            "role": "user",
+            "content": "How to execute an interactive bash shell inside a Kubernetes pod"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Attach your terminal dynamically into an infrastructure pod node:\nkubectl exec -it pod-name -- /bin/bash\n"
+        },
+        {
+            "role": "user",
+            "content": "How to apply a Kubernetes configuration manifest file"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Create or modify orchestrator assets declarative from yaml:\nkubectl apply -f deployment.yaml\n"
+        },
+        {
+            "role": "user",
+            "content": "How to delete a Kubernetes resource using a manifest file"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Tear down components tracking declarations referenced inside raw files:kubectl delete -f deployment.yaml\n"
+        },
+        {
+            "role": "user",
+            "content": "How to troubleshoot a Kubernetes pod stuck in CrashLoopBackOff"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Check the pod events, recent container restarts, and application logs to identify the real startup failure:\nkubectl describe pod my-app-5f8c9d -n production\nkubectl logs my-app-5f8c9d -n production --previous\n\nThis is commonly caused by a bad config, missing secret, or an application crashing immediately after startup.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to investigate a Docker container that exits immediately"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Inspect the container's exit code and logs to determine whether the process failed at startup or the image entrypoint is incorrect:\ndocker ps -a\ndocker logs my-container\n\ndocker inspect my-container --format '{{.State.ExitCode}}'\n"
+        },
+        {
+            "role": "user",
+            "content": "How to fix a PostgreSQL connection refused error"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Verify that the PostgreSQL service is listening on the expected port and that the firewall or binding configuration is not blocking access:\nsudo systemctl status postgresql\nsudo ss -ltnp | grep 5432\n\nIf the service is running but connections are refused, review the listen_addresses and pg_hba.conf settings.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to troubleshoot an Nginx 502 Bad Gateway error"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Check whether the upstream application is reachable and whether Nginx is forwarding traffic correctly:\nsudo tail -f /var/log/nginx/error.log\ncurl -I http://127.0.0.1:8080\n\nA 502 often indicates the backend service is down, crashed, or not listening on the expected port.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to recover from low disk space on a Linux server"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Find large files or directories consuming disk space and remove or archive the unnecessary data:\ndf -h\nsudo du -sh /var/* 2>/dev/null | sort -hr\nsudo journalctl --vacuum-time=2d\n\nThis is a common production issue when logs, container data, or temporary files grow unexpectedly.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to diagnose a TLS certificate expiration issue"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Check the validity window of the certificate used by your web service and renew it if the expiry date has passed:\nopenssl s_client -connect example.com:443 -servername example.com\n\nIf the certificate is expired, update the certificate chain and reload the web server or reverse proxy.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to resolve a GitHub Actions runner permission failure"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Review the workflow logs and verify that the runner has the necessary permissions for the repository or organization:\ncat /var/log/github-runner/*.log\nsudo ./svc.sh status\n\nPermission issues are often caused by missing repository access, expired credentials, or an incorrect runner registration token.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to investigate a Kubernetes deployment that never becomes ready"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Inspect the deployment rollout status, pod readiness, and probe configuration to find why the workload is stuck:\nkubectl rollout status deployment/my-service -n staging\nkubectl describe deployment my-service -n staging\nkubectl get pods -n staging -o wide\n\nReadiness failures are frequently caused by failing health checks, missing dependencies, or slow startup times.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to troubleshoot high CPU usage on a Linux server"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Identify the top consumers of CPU time and confirm whether the issue is caused by a single process or a broader saturation event:\ntop\nps -eo pid,pcpu,pmem,comm --sort=-pcpu | head\nsudo perf top\n\nThis is commonly caused by an application loop, a runaway background job, or a poorly tuned query.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to investigate memory pressure on a Linux machine"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Check resident memory usage and look for processes that may be leaking memory or triggering swap pressure:\nfree -h\nps -eo pid,pmem,rsz,comm --sort=-rss | head\nvmstat 1 5\n\nIf swap usage climbs sharply, the system may be under-provisioned or running memory-intensive workloads.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to diagnose slow disk I O on a server"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Measure disk latency and determine whether storage is the bottleneck for your workload:\niostat -x 1\nsudo iotop\n\ndf -h\n\nHigh await times and queue depth spikes usually indicate storage saturation or a slow underlying disk.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to troubleshoot a cron job that is not running"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Check the cron service, the job definition, and the mail output or log to determine why the task did not execute:\nsystemctl status cron\ncrontab -l\nsudo tail -f /var/log/syslog | grep cron\n\nA missing shell path, incorrect time expression, or permission issue often causes cron failures.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to fix SSH permission denied errors"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Validate that the private key permissions are correct, that the public key is present on the remote host, and that the user account exists:\nchmod 600 ~/.ssh/id_ed25519\nssh -v user@host\ncat ~/.ssh/authorized_keys\n\nPermission denied errors are often caused by wrong file permissions or an invalid key format.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to resolve apt update failures"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Inspect the repository configuration, DNS resolution, and package cache when apt cannot fetch updated metadata:\nsudo apt update\nsudo journalctl -u apt-daily\ncat /etc/apt/sources.list\n\nBroken mirror entries or stale package indexes frequently cause these failures.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to troubleshoot SELinux denials"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Review the denied operations and adjust the context or policy as needed for the affected application:\nauditctl -l\nsudo ausearch -m avc -ts recent\nsudo setsebool -P httpd_can_network_connect 1\n\nSELinux denials often appear after new services, mounts, or web server changes.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to handle a stale lock file in a Linux application"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Locate the lock file and verify whether the originating process is still alive before removing it:\nfind /var/run -name \"*.pid\"\nps -p 12345\nrm /var/run/app.lock\n\nOnly remove a lock file after confirming the process is no longer running.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to troubleshoot Nginx too many open files errors"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Inspect the current file descriptor limits and the web server worker configuration to see if the process reached its limit:\nulimit -n\nps aux | grep nginx\nsudo tail -f /var/log/nginx/error.log\n\nIncreasing the system limit or reducing the worker count often resolves the issue.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to investigate an OOMKilled Kubernetes pod"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Inspect the pod events and resource requests to determine whether the container exceeded its memory limit:\nkubectl describe pod my-app -n production\nkubectl get pod my-app -n production -o wide\nkubectl logs my-app -n production\n\nOOMKilled events usually indicate the container needs more memory or a smaller workload footprint.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to troubleshoot a Kubernetes service that is not reachable"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Verify the Service selector, Endpoints, and firewall policies to ensure traffic is routed correctly:\nkubectl get svc\nkubectl get endpoints\nkubectl describe svc my-service -n default\n\nA misconfigured selector or missing pod readiness is a common cause.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to fix Docker daemon not running"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Check whether the Docker service is active and whether the socket is available to client tools:\nsystemctl status docker\nsudo journalctl -u docker\nsudo dockerd\n\nThe daemon may be stopped, crashed, or blocked by a configuration issue.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to resolve Docker Compose port conflicts"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Inspect the listening ports and adjust the compose config if another service already owns the requested port:\ndocker compose ps\nsudo ss -ltnp | grep 8080\nnetstat -tulpn | grep 8080\n\nPort conflicts are often caused by another process already bound to the host port.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to troubleshoot PostgreSQL replication lag"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Check the replica state and streaming status to find whether replication is delayed or stalled:\nsudo -u postgres psql -c \"SELECT client_addr, state, sync_state FROM pg_stat_replication;\"\nsudo -u postgres psql -c \"SELECT * FROM pg_stat_wal_receiver;\"\n\nHigh replication lag is often caused by network saturation or a slow standby disk.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to fix MySQL max connections errors"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Review the existing open connections and raise or tune the server limits if the workload needs more capacity:\nshow processlist;\nshow variables like 'max_connections';\n\nThis problem commonly appears after an application scales up or leaks connections.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to troubleshoot Redis memory evictions"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Check the eviction policy and memory usage to see whether Redis is dropping keys under pressure:\nredis-cli INFO memory\nredis-cli CONFIG GET maxmemory\nredis-cli CLIENT LIST\n\nMemory evictions often happen when the cache size is too large for the allocated memory.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to diagnose TLS handshake failures"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Verify the certificate chain, cipher compatibility, and protocol version used by the server:\nopenssl s_client -connect example.com:443 -servername example.com\nnmap --script ssl-enum-ciphers example.com -p 443\n\nHandshake failures are commonly caused by expired certificates or weak protocol settings.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to investigate certificate chain issues"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Inspect the issued certificate chain and confirm that intermediate certificates are present and valid:\nopenssl verify -purpose sslserver -CAfile ca.pem server.pem\nopenssl x509 -in server.pem -text -noout\n\nBroken chains typically appear after a rollout or an incomplete certificate update.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to fix a Terraform state lock"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Identify the active lock holder and release it only when you verify the current operation has stopped:\nterraform force-unlock <lock-id>\nterraform state list\n\nState locks usually appear after a canceled or interrupted apply operation.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to troubleshoot an Ansible playbook failure"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Re-run the task with verbose output and inspect the exact module failure to identify the root cause:\nansible-playbook playbook.yml -vvv\nansible-playbook playbook.yml --check\n\nMost failures are caused by bad inventory data, syntax issues, or missing dependencies.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to recover from a failed Vault secret read"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Verify the token permissions, secret path, and Vault server connectivity before attempting another read:\nvault kv get secret/app\nvault token lookup\ncurl -H \"X-Vault-Token: $VAULT_TOKEN\" http://127.0.0.1:8200/v1/sys/health\n\nSecret read failures commonly stem from bad credentials or an inaccessible mount.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to investigate a Prometheus target that is down"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Check the scrape configuration and the target endpoint itself to confirm whether it is healthy and reachable:\ncurl http://target:9090/metrics\nkubectl get servicemonitor -A\nsudo systemctl status prometheus\n\nA target can go down due to an application outage, bad labels, or an incorrect port.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to debug missing logs in Loki or Elasticsearch"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Confirm that the log shipper is healthy, that the index or stream is available, and that the endpoint is receiving data:\ncurl http://localhost:3100/ready\ncurl http://localhost:9200/_cluster/health\nsudo journalctl -u fluent-bit\n\nMissing logs are often caused by dropped payloads, bad pipelines, or routing issues.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to fix a systemd service that is stuck in a failed state"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Inspect the unit state, restart counters, and recent journal entries to determine why the service is not recovering:\nsystemctl status my-service\njournalctl -u my-service -n 100\nsystemctl reset-failed my-service\n\nFailed services can remain stuck after repeated crashes or bad dependency ordering.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to troubleshoot swap usage spikes"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Check whether the machine is swapping heavily and identify which processes are consuming memory:\nswapon --show\nfree -h\nps aux --sort=-rss | head\n\nSwap spikes often appear when RAM limits are too low for the active workload.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to investigate a firewall blocking traffic"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Verify the active firewall rules and the service port to confirm whether the connection is being denied:\nsudo ufw status numbered\niptables -L -n\nsudo netstat -tulpn | grep 443\n\nFirewall issues are commonly introduced after a new rule or a security hardening change.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to diagnose network time drift"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Check the system clock and synchronize with a reliable time source if the server is drifting:\ndate\nchronyc tracking\nsudo timedatectl set-ntp true\n\nTime drift can break certificates, log ordering, and distributed authentication.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to recover from journald disk pressure"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Clean up old logs or rotate journals when the logging subsystem is consuming too much storage:\nsudo journalctl --vacuum-size=500M\nsudo journalctl --vacuum-time=2d\n\nJournald pressure commonly occurs when verbose logs accumulate over time.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to fix inode exhaustion on a filesystem"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Check inode usage and remove unnecessary files or directories that are consuming file entries:\ndf -i\nfind /var -xdev -type f | wc -l\n\ninode exhaustion usually happens when there are too many small files in one location.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to identify zombie processes"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Inspect the process table and confirm whether child processes are waiting for a parent to reap them:\nps aux | grep Z\nps -o pid,ppid,stat,comm -p <pid>\n\nZombie processes generally indicate a parent process is not handling child termination correctly.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to troubleshoot a slow database query"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Review the query plan, indices, and execution time to find where the workload is bottlenecking:\nEXPLAIN ANALYZE SELECT * FROM orders WHERE created_at > NOW() - INTERVAL '1 day';\nSHOW INDEX FROM orders;\n\nSlow queries often result from missing indexes or inefficient joins.\n"
+        },
+        {
+            "role": "user",
+            "content": "How to recover from a broken mount after reboot"
+        },
+        {
+            "role": "assistant",
+            "content": "",
+			"answer":" Check the fstab configuration and mount state after a reboot to verify the filesystem is still intended to attach:\ncat /etc/fstab\nmount -a\nsudo dmesg | grep -i mount\n\nBroken mounts are frequently caused by missing devices, bad UUIDs, or timing issues at boot.\n"
+        }
+    ]
+}
